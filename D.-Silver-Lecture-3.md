@@ -4,6 +4,7 @@
 [D. Silver Lec 3/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/DP.pdf)
 
 ## 궁금증
+Q0. DP에서는 MRP만? action을 greedy하게 하니 MDP일 것 같은데, 전반에서는 v function만 보다가 policy improvement에서 q function도 보기 시작함.
 (무시 가능) Q1. 교재 중 발췌: "Control: MDP가 주어졌을 때 optimal value function(v<sub>∗</sub>)과 optimal policy(π<sub>∗</sub>)를 구하는 것. 최종 목적인 optimal solution을 구할 수 있다." <br>
 (무시 가능) Q1-a. control은 최적값 찾는 것임 <br>
 (그런 것 같기도 한데.. control이란 게 꼭 그런건가요? 단어 뜻 그대로 optimization의 목적 아닌가?) <br>
@@ -26,6 +27,24 @@ Q3. 마지막 식은 행렬 곱으로 써본 건가요? 저렇게 되나요? ([L
 
 예시2) policy evaluation을 통해서 value function의 참 값을 구할 수 있는지 살펴보는 예제이다. 4×4 바둑판에서 총 16개의 state와 4개의 action(좌,우,상,하)로 이루어져 있다. 이 때 왼쪽 위 모서리, 오른쪽 아래 모서리로 나가는 문제를 풀며 매 움직임 당 reward를 -1로 준다. policy는 uniform random으로 주어진다.
 
-이 때, 주어진 조건에서 Bellman equation vk+1(s)=∑a∈Aπ(a|s)(Ras+γ∑s′∈SPass′vk(s′)) 을 풀면 아래와 같이 value function의 참 값을 구할 수 있게 된다. 그리고 이를 통해서 optimal policy도 구할 수 있게 된다.
+이 때, 주어진 조건에서 Bellman equation v<sub>k+1</sub>(s)=∑<sub>a∈A</sub>π(a|s)(R<sup>a</sup><sub>s</sub>+γ∑<sub>s′∈S</sub>P<sup>a</sup><sub>ss′</sub>v<sub>k</sub>(s′)) 을 풀면 아래와 같이 value function의 참 값을 구할 수 있게 된다. 그리고 이를 통해서 optimal policy도 구할 수 있게 된다.
 
 ![](https://whikwon.github.io/images/david_silver/gridworld.png)
+![](https://whikwon.github.io/images/david_silver/gridworld2.png)
+
+아래 세 개는 벌써 3번의 iterations만에 optimal policy에 수렴했음을 얘기하는 듯.
+
+### Policy iteration
+평가는 위와 마찬가지로 value function을 통해서 진행하고 개선은 value function에서 action을 greedy하게 택하는 방식을 취한다. 그림으로 나타내면 아래와 같은데 어떤 v,π에서 시작하든 iteration을 통해서 optimal policy, value function에 도달할 수 있다.
+
+![](https://whikwon.github.io/images/david_silver/policy_iteration.png)
+
+
+![](https://whikwon.github.io/images/david_silver/policy_improvement.png)
+
+Q. 두번째 식에서 LHS π' 들어간 것. 다음 스텝(successor)을 보기 때문에 /'/이 들어간 건지? 아님 그냥 optimal하다는 뜻의 /*/ 대신 쓴 건지? 근데 s'이 아니라 π'(s)이니까 π에서 한단계 optimal하게 업그레이드 하는 것을 말하는 듯
+
+
+### Dynamic Programming Algorithms
+지금까지의 진행을 요약하면? 
+![](https://whikwon.github.io/images/david_silver/DP_algorithms.png)
