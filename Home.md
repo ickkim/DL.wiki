@@ -11,3 +11,7 @@ DL / RL 스터디 소통, 특히 질의/응답을 위해 만들어봤어요.
  - [D. Silver 강좌 9: Exploration and Exploitation](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-9)
  - [D. Silver 강좌 10: [Case Study] RL in Classic Games](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-10)  
 
+### 유용한 강의
+
+### 유용한 블로그
+
