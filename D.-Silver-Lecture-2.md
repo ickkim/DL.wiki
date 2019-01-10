@@ -18,4 +18,4 @@ MDP에서는 state-value function과 action-value function 두가지를 정의/�
 
 ## 4. Bellman Expectation Equation
 action의 선택에 따른 분기를 고려하여,
-v -> q -> v' -> q'
+v → q → v'→ q'
