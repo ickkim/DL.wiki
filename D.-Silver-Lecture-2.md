@@ -1,4 +1,4 @@
-# RL_Lecture2: Markov Decision Processes
+# Markov Decision Processes
 [권휘의 한글 요약 2/10](https://whikwon.github.io/articles/2017-11/RL_Lecture2)
 [D. Silver Lec 2/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/MDP.pdf)
 
