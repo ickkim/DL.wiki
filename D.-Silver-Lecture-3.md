@@ -4,10 +4,22 @@
 [D. Silver Lec 3/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/DP.pdf)
 
 ## 궁금증
-Q0. DP에서는 MRP만? action을 greedy하게 하니 MDP일 것 같은데, 전반에서는 v function만 보다가 policy improvement에서 q function도 보기 시작함.
-(무시 가능) Q1. 교재 중 발췌: "Control: MDP가 주어졌을 때 optimal value function(v<sub>∗</sub>)과 optimal policy(π<sub>∗</sub>)를 구하는 것. 최종 목적인 optimal solution을 구할 수 있다." <br>
-(무시 가능) Q1-a. control은 최적값 찾는 것임 <br>
+**Q0**. DP에서는 MRP만? action을 greedy하게 하니 MDP일 것 같은데, 전반에서는 v function만 보다가 policy improvement에서 q function도 보기 시작함.<br>
+(trivial) Q1. 교재 중 발췌: "Control: MDP가 주어졌을 때 optimal value function(v<sub>∗</sub>)과 optimal policy(π<sub>∗</sub>)를 구하는 것. 최종 목적인 optimal solution을 구할 수 있다." <br>
+(trivial) Q1-a. control은 최적값 찾는 것임 <br>
 (그런 것 같기도 한데.. control이란 게 꼭 그런건가요? 단어 뜻 그대로 optimization의 목적 아닌가?) <br>
+
+**Q5**. DP는 bootstraping 한다고하는데....(model free는 그렇지 않고), bootstraping 뭔가요? <br>
+>A1. 통계학에서의 부트스트랩 (Bootstrap in statistics)<br>
+일단 “bootstrapping”이란 용어는 통계학에서 사용된다. 이는 가설 검증(test)을 하거나 메트릭(metric)을 계산하기 전에 random sampling을 적용하는 방법을 일컫는다.<br>
+A2. ML에서의 부트스트랩 (Bootstrap in machine learning)<br>
+이 “bootstrapping”은 ML에서도 사용되며, 이는 랜덤 샘플링을 통해 training data를 늘리는 방법이다.
+데이터가 편향이 심할 때, 적은 데이터 수를 늘이기 위해서 쓴다.
+
+“bootstrapping”이 사용되는 경우로 데이터 셋(training set) 내의 데이터 분포가 고르지 않은 경우를 말할 수 있다.
+출처: [2015년 일반인 개인 블로그](https://learningcarrot.wordpress.com/2015/11/12/%EB%B6%80%ED%8A%B8%EC%8A%A4%ED%8A%B8%EB%9E%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-bootstrapping/)
+![](https://learningcarrot.files.wordpress.com/2015/11/ozone.png)
+> overfitting 막는 용
 
 ## 내용 정리
 ### Policy Evaluation
