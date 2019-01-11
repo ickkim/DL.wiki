@@ -19,7 +19,7 @@ A2. ML에서의 부트스트랩 (Bootstrap in machine learning)<br>
 “bootstrapping”이 사용되는 경우로 데이터 셋(training set) 내의 데이터 분포가 고르지 않은 경우를 말할 수 있다.
 출처: [2015년 일반인 개인 블로그](https://learningcarrot.wordpress.com/2015/11/12/%EB%B6%80%ED%8A%B8%EC%8A%A4%ED%8A%B8%EB%9E%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-bootstrapping/)
 ![](https://learningcarrot.files.wordpress.com/2015/11/ozone.png)
-> overfitting 막는 용
+> overfitting 막는 용도
 
 ## 내용 정리
 ### Policy Evaluation
