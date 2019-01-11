@@ -1,3 +1,32 @@
 # Model-Free Prediction
 [권휘의 한글 요약 4/10](https://whikwon.github.io/articles/2017-11/RL_Lecture4) <br>
 [D. Silver Lec 4/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/MC-TD.pdf)
+
+##
+> 강의 목적: MDP가 주어지지 않았을 때, 어떤 방법을 사용해서 value function을 정확하게 구할 수 있을까? <br>
+강의 범위: Prediction과 Control([아마 Lec 5](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-4/_edit)) 중 Predictions만 다룸<br>
+
+* model-free란? <br>
+MDP가 주어지지 않았을 때(model-free)를 의미 <br>
+* 그럼 이 때 문제를 어떻게 해결할 것인가? MC와 TD가 해결 방법 중 하나인 듯<br>
+* (이 강의에서는) Prediction과 Control([아마 Lec 5](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-5/)) 중 Predictions만 다룸<br>
+* (Prediction은 policy evaluation을 다룸)  <br>
+→ (value function을 구하는 문제를 주로 다룸) <br>
+→ (어떤 성능을 RMS error를 통해서 평가) 
+
+## A. Monte-Carlo Reinforcement Learning
+* model-free인 MC method는 완전한 episode 경험으로부터 직접적으로 배움 <br>
+* DP에서처럼 [bootstrapping](https://learningcarrot.wordpress.com/2015/11/12/%EB%B6%80%ED%8A%B8%EC%8A%A4%ED%8A%B8%EB%9E%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-bootstrapping/)을 하지 않으며 끝이 있는 episode에 대해서만 적용 <br>
+* Prediction 방법은 `value == mean return` 으로 놓고 문제 풀기. <br> 
+이전에는 mean이 아닌 expected return으로 했다고함.<br>
+
+### value function을 구하기: 2가지 policy evaluation 방법 사용 <br>
+1) First-Visit MC Policy Evaluation <br>
+2) Every-Visit MC Policy Evaluation
+
+## B. Temporal-Difference Learning
+* model-free인 TD는 episode가 완전하지 않아도 되며 
+* DP에서처럼 bootstrapping 을 사용.
+* MC에서 G<sub>t</sub>(actual return) 사용하였으나, TD R<sub>t+1</sub>+γV(S<sub>t+1</sub>)(estimated return) 사용
+![](https://whikwon.github.io/images/david_silver/MC_vs_TD.png)
+![](https://whikwon.github.io/images/david_silver/driving_home.png)
