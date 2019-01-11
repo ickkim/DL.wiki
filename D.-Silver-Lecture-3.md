@@ -20,7 +20,10 @@ A2. ML에서의 부트스트랩 (Bootstrap in machine learning)<br>
 (ex. 대부분의 샘플이 A이고, 극소수만 B인 경우)<br>
 출처: [2015년 일반인 개인 블로그](https://learningcarrot.wordpress.com/2015/11/12/%EB%B6%80%ED%8A%B8%EC%8A%A4%ED%8A%B8%EB%9E%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-bootstrapping/)
 ![](https://learningcarrot.files.wordpress.com/2015/11/ozone.png)
-> overfitting 막는 용도
+> overfitting 막는 용도<br>
+회색으로 표시된 각각의 model은 overfit되어 있지만,<br>
+그들의 평균으로 이루어진 빨간선은 더 안정적이다. <br>
+(출처: Wikipedia/Bootstrap_aggregating)
 
 ## 내용 정리
 ### Policy Evaluation
