@@ -24,4 +24,4 @@ DL / RL 스터디 소통, 특히 질의/응답을 위해 만들어봤어요.
 
 
 
-1. [Sutton 책 Web](http://www.incompleteideas.net/book/ebook/the-book.html)
+1. [Richard S. Sutton 책 Web](http://www.incompleteideas.net/book/ebook/the-book.html)
