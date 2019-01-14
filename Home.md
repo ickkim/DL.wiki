@@ -16,7 +16,7 @@ DL / RL 스터디 소통, 특히 질의/응답을 위해 만들어봤어요.
 ### [Book] (PyTorch를 활용한) 강화학습 /심층강화학습 실전 입문 by 오가와 유타로
 
 ### 유용한 강의
-AIoT(매직에코), 01/14~18/19
+* [AIoT(매직에코), 01/14~18/19](https://github.com/ickkim/DL/wiki/AIoT-%EA%B0%95%EC%9D%98)
 
 ### 유용한 블로그 (ickkim 추천순)
 1. [Andrej Karpathy blog: Deep Reinforcement Learning: Pong from Pixels](http://karpathy.github.io/2016/05/31/rl/) <br>
