@@ -1,6 +1,4 @@
 # Model-Free Prediction
-[권휘의 한글 요약 4/10](https://whikwon.github.io/articles/2017-11/RL_Lecture4) <br>
-[D. Silver Lec 4/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/MC-TD.pdf)
 
 ##
 > 강의 목적: MDP가 주어지지 않았을 때, 어떤 방법을 사용해서 value function을 정확하게 구할 수 있을까? <br>
@@ -30,3 +28,9 @@ MDP가 주어지지 않았을 때(model-free)를 의미 <br>
 * MC에서 G<sub>t</sub>(actual return) 사용하였으나, TD R<sub>t+1</sub>+γV(S<sub>t+1</sub>)(estimated return) 사용
 ![](https://whikwon.github.io/images/david_silver/MC_vs_TD.png)
 ![](https://whikwon.github.io/images/david_silver/driving_home.png)
+
+
+
+> reference <br>
+[권휘의 한글 요약 4/10](https://whikwon.github.io/articles/2017-11/RL_Lecture4) <br>
+[D. Silver Lec 4/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/MC-TD.pdf)
