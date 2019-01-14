@@ -1,6 +1,4 @@
 # Markov Decision Processes
-[권휘의 한글 요약 2/10](https://whikwon.github.io/articles/2017-11/RL_Lecture2) <br>
-[D. Silver Lec 2/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/MDP.pdf)
 
 ## Bellman eqn in matrix form
 (추가)
@@ -19,3 +17,9 @@ MDP에서는 state-value function과 action-value function 두가지를 정의/�
 ## 4. Bellman Expectation Equation
 action의 선택에 따른 분기를 고려하여,
 v → q → v'→ q'
+
+
+
+> reference <br>
+[권휘의 한글 요약 2/10](https://whikwon.github.io/articles/2017-11/RL_Lecture2) <br>
+[D. Silver Lec 2/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/MDP.pdf)
