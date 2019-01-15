@@ -7,6 +7,10 @@
 (그런 것 같기도 한데.. control이란 게 꼭 그런건가요? 단어 뜻 그대로 optimization의 목적 아닌가?) <br>
 
 >**Q5**. DP는 bootstraping 한다고하는데....(model free는 그렇지 않고), bootstraping 뭔가요? <br>
+A0. state의 value의 estimate를 "다음 state의 value의 estimate"( V(S<sub>t+1</sub>) )<br>
+로 update하는 것을 bootstrapping 이라고 한다. <br> 
+MC는 bootstrapping을 하지 않고 DP와 TD는 bootstrapping을 한다.<br><br>
+
 A1. 통계학에서의 부트스트랩 (Bootstrap in statistics)<br>
 일단 “bootstrapping”이란 용어는 통계학에서 사용된다. 이는 가설 검증(test)을 하거나 메트릭(metric)을 계산하기 전에 random sampling을 적용하는 방법을 일컫는다.<br>
 A2. ML에서의 부트스트랩 (Bootstrap in machine learning)<br>
