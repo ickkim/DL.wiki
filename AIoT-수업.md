@@ -3,6 +3,7 @@
 [python basic](https://study-code.gitbook.io/python-basic/)
 
 *  강사 추천 서적
+
 [파이썬 라이브러리를 활용한 머신러닝](http://www.kyobobook.co.kr/product/detailViewKor.laf?ejkGb=KOR&mallGb=KOR&barcode=9788968483394&orderClick=LEA&Kc=)
 
 
