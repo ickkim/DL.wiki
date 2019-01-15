@@ -2,7 +2,7 @@
 
 ##
 > 강의 목적: MDP가 주어지지 않았을 때, 어떤 방법을 사용해서 value function을 정확하게 구할 수 있을까? <br>
-강의 범위: Prediction과 Control([아마 Lec 5](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-4/_edit)) 중 Predictions만 다룸<br>
+강의 범위: Prediction과 Control([Lec 5](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-4/_edit)) 중 Predictions만 다룸<br>
 
 * model-free란? <br>
 MDP가 주어지지 않았을 때(model-free)를 의미 <br>
