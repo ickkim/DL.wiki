@@ -2,12 +2,11 @@
 
 ##
 > 강의 목적: MDP가 주어지지 않았을 때, 어떤 방법을 사용해서 value function을 정확하게 구할 수 있을까? <br>
-강의 범위: Prediction과 Control([Lec 5](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-4/_edit)) 중 Predictions만 다룸<br>
+강의 범위: Prediction과 Control([Lec 5](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-5)) 중 Predictions만 다룸<br>
 
 * model-free란? <br>
 MDP가 주어지지 않았을 때(model-free)를 의미 <br>
 * 그럼 이 때 문제를 어떻게 해결할 것인가? MC와 TD가 해결 방법 중 하나인 듯<br>
-* (이 강의에서는) Prediction과 Control([아마 Lec 5](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-5/)) 중 Predictions만 다룸<br>
 * (Prediction은 policy evaluation을 다룸)  <br>
 → (value function을 구하는 문제를 주로 다룸) <br>
 → (어떤 성능을 RMS error를 통해서 평가) 
