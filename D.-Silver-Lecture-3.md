@@ -1,13 +1,13 @@
 # Planning by Dynamic Programming
 
-## 질문
-**Q0**. DP에서는 MRP만? action을 greedy하게 하니 MDP일 것 같은데, 전반에서는 v function만 보다가 policy improvement에서 q function도 보기 시작함.<br>
+## 
+>**Q0**. DP에서는 MRP만? action을 greedy하게 하니 MDP일 것 같은데, 전반에서는 v function만 보다가 policy improvement에서 q function도 보기 시작함.<br>
 (trivial) Q1. 교재 중 발췌: "Control: MDP가 주어졌을 때 optimal value function(v<sub>∗</sub>)과 optimal policy(π<sub>∗</sub>)를 구하는 것. 최종 목적인 optimal solution을 구할 수 있다." <br>
 (trivial) Q1-a. control은 최적값 찾는 것임 <br>
 (그런 것 같기도 한데.. control이란 게 꼭 그런건가요? 단어 뜻 그대로 optimization의 목적 아닌가?) <br>
 
-**Q5**. DP는 bootstraping 한다고하는데....(model free는 그렇지 않고), bootstraping 뭔가요? <br>
->A1. 통계학에서의 부트스트랩 (Bootstrap in statistics)<br>
+>**Q5**. DP는 bootstraping 한다고하는데....(model free는 그렇지 않고), bootstraping 뭔가요? <br>
+A1. 통계학에서의 부트스트랩 (Bootstrap in statistics)<br>
 일단 “bootstrapping”이란 용어는 통계학에서 사용된다. 이는 가설 검증(test)을 하거나 메트릭(metric)을 계산하기 전에 random sampling을 적용하는 방법을 일컫는다.<br>
 A2. ML에서의 부트스트랩 (Bootstrap in machine learning)<br>
 이 “bootstrapping”은 ML에서도 사용되며, 이는 랜덤 샘플링을 통해 training data를 늘리는 방법이다.
@@ -33,6 +33,8 @@ Q2. (영어 단어) 어떤 점에서 synchronous backup? 순서대로 해서? �
 다시 말하면, 어떤 객체 또는 함수 내부에서 다른 함수를 호출했을 때, 이 함수의 결과를 호출한 쪽에서 처리하면 동기입니다.<br><br>
 비동기는 요청과 그 결과가 동시에 일어나지 않는다는 뜻이며,<br>
 동기와 달리 어떤 객체 또는 함수 내부에서 다른 함수를 호출했을 때, 이 함수의 결과를 호출한 쪽에서 처리하지 않으면 비동기입니다.
+
+> Q. backup? 뭘 뜻하는건가요? tree search에서 세가지 backup이라고 권휘 블로그에는 정리되어 있다.
 
 ![](https://whikwon.github.io/images/david_silver/iterative_policy_evaluation.png)
 
