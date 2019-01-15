@@ -4,8 +4,8 @@
              따라서 메모리 문제 해결하기위해 value function을 근사식으로 나타내보자 
 
 ### Value Function Approximation
-Solve (Backgammon(1020), Go(10170), Helicopter(continuous)) with model-free method <br>
-How to scale up? → value function을 근사하자!
+Let's solve (Backgammon(1020), Go(10170), Helicopter(continuous)) with model-free method~! <br>
+How to scale up? → value function을 근사하자~!
 
 ![](https://whikwon.github.io/images/david_silver/value_approximation.png)<br>
 * 메모리 문제를 해결
