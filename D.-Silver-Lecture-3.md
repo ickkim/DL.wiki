@@ -34,7 +34,9 @@ Q2. (영어 단어) 어떤 점에서 synchronous backup? 순서대로 해서? �
 비동기는 요청과 그 결과가 동시에 일어나지 않는다는 뜻이며,<br>
 동기와 달리 어떤 객체 또는 함수 내부에서 다른 함수를 호출했을 때, 이 함수의 결과를 호출한 쪽에서 처리하지 않으면 비동기입니다.
 
-> Q. backup? 뭘 뜻하는건가요? tree search에서 세가지 backup이라고 권휘 블로그에는 정리되어 있다.
+> Q. backup? 뭘 뜻하는건가요? <br>
+A. [권휘 블로그 4강 Model Free Prediction](https://whikwon.github.io/articles/2017-11/RL_Lecture4) 
+backup은 어떤 state의 value를 미래의 state의 value로 update하는 것을 의미한다
 
 ![](https://whikwon.github.io/images/david_silver/iterative_policy_evaluation.png)
 
