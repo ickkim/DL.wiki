@@ -25,8 +25,10 @@ A2. ML에서의 부트스트랩 (Bootstrap in machine learning)<br>
 ## 내용 정리
 ### Policy Evaluation
 1) Iterative Policy Evaluation <br>
-policy π에 대해 평가를 하기 위해서 value function을 구한다. 방법은 iterative application of Bellman expectation backup 을 사용한다. 아래 그림을 보면 쉬운데 Bellman equation에 따라서 순서대로 one-step lookahead 방식으로 value function을 구하는 방법이다. (v1→v2→...→vπ) 순서대로 처리하므로 synchronous backup의 형태로 진행이 되는데 나중에 asynchronous backup에 대해서도 살펴본다고 한다. <br>
-Q2. (영어 단어) 어떤 점에서 synchronous backup? 순서대로 해서? 순서대로 안할때 asynchronous?
+policy π에 대해 평가를 하기 위해서 value function을 구한다. 방법은 iterative application of Bellman expectation backup 을 사용한다. 아래 그림을 보면 쉬운데 Bellman equation에 따라서 순서대로 one-step lookahead 방식으로 value function을 구하는 방법이다. (v<sub>1</sub>→v<sub>2</sub>→...→v<sub>π</sub>) 순서대로 처리하므로 synchronous backup의 형태로 진행이 된다. <br>
+
+>Q2. (영어 단어) 어떤 점에서 synchronous backup? 순서대로 해서? 순서대로 안할때 asynchronous? <br>
+ A. (             )
 
 > cf) **Javascript에서 동기(Synchronous)와 비동기(Asynchronous) 개념** <br>
 동기는 요청과 그 결과가 **동시에** 일어난다는 뜻입니다.<br>
