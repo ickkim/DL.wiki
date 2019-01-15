@@ -1,6 +1,6 @@
 # Value Function Approximation
 
-> 강의 내용:  tabular한 방식은 MDP가 커질 수록  state, action table을 과대해짐. <br>
+> 강의 내용:  tabular한 방식은 MDP가 커질 수록  state, action table이 과대해짐. <br>
              따라서 메모리 문제 해결하기위해 value function을 근사식으로 나타내보자 
 
 ### Value Function Approximation
