@@ -32,7 +32,10 @@ layer 1: 0.9767<br>
 layer 10: 0.1116 폭 작게<br>
 layer 10: 0.96XX 폭 256<br>
 layer 10: 0.9707<br>
+
 layer 11: 0.855<br>
+layer 11: 0.098 드롭아웃<br>
+
 layer 12: 0.1032<br>
 layer 15: 0.0839 폭 256<br>
 layer 17: 0.1009 폭 256<br>
