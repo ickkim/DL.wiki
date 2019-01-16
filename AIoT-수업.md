@@ -26,12 +26,14 @@
 
 codelab gpu 무료사용
 
-layer 1: 0.9767
-layer 10: 0.1116 폭 작게
-layer 10: 0.96XX 폭 256
-layer 10: 0.9707
-layer 11: 0.855
-layer 12: 0.1032
-layer 15: 0.0839 폭 256
-layer 17: 0.1009 폭 256
+
+TensorFlow-Tutorials06 - MNIST 예제 1 <br>
+layer 1: 0.9767<br>
+layer 10: 0.1116 폭 작게<br>
+layer 10: 0.96XX 폭 256<br>
+layer 10: 0.9707<br>
+layer 11: 0.855<br>
+layer 12: 0.1032<br>
+layer 15: 0.0839 폭 256<br>
+layer 17: 0.1009 폭 256<br>
 layer 20: 0.1009 폭 256
