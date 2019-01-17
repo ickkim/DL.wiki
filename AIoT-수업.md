@@ -12,7 +12,7 @@
 
 * [유투브 허민석](https://www.youtube.com/user/TheEasyoung)
 
-* [gcamp 홈피](https://www.g.camp/)
+* [g.camp 홈피](https://www.g.camp/)
 
 
 ##### 실습 툴
