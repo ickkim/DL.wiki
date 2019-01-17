@@ -43,6 +43,15 @@ model은 MDP의 S,A,P,R을 parameter η에 대해 나타낸 것이다
 
 몇몇 episode만 sampling해서 만들어내는 방법
 
+![](https://whikwon.github.io/images/david_silver/simulation_search.png)
+
+3) Monte-Carlo Search
+
+4) Monte-Carlo Tree Search
+
+5) Temporal-Difference Search
+
+6) Dyna-2
 
 
 > reference <br>
