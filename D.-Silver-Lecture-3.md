@@ -1,10 +1,6 @@
 # Planning by Dynamic Programming
 
 ## 
->**Q0**. DP에서는 MRP만? action을 greedy하게 하니 MDP일 것 같은데, 전반에서는 v function만 보다가 policy improvement에서 q function도 보기 시작함.<br>
-(trivial) Q1. 교재 중 발췌: "Control: MDP가 주어졌을 때 optimal value function(v<sub>∗</sub>)과 optimal policy(π<sub>∗</sub>)를 구하는 것. 최종 목적인 optimal solution을 구할 수 있다." <br>
-(trivial) Q1-a. control은 최적값 찾는 것임 <br>
-(그런 것 같기도 한데.. control이란 게 꼭 그런건가요? 단어 뜻 그대로 optimization의 목적 아닌가?) <br>
 
 >**Q5**. DP는 bootstraping 한다고하는데....(model free는 그렇지 않고), bootstraping 뭔가요? <br>
 A0. 현재 state의 value의 estimate를 `다음 state의 value의 estimate, V(S<sub>t+1</sub>)` <br>
@@ -28,6 +24,13 @@ A3. ML에서의 부트스트랩 (Bootstrap in machine learning)<br>
 회색으로 표시된 각각의 model은 overfit되어 있지만,<br>
 그들의 평균으로 이루어진 빨간선은 더 안정적이다. <br>
 (출처: Wikipedia/Bootstrap_aggregating)
+
+
+>**Q0**. DP에서는 MRP만? action을 greedy하게 하니 MDP일 것 같은데, 전반에서는 v function만 보다가 policy improvement에서 q function도 보기 시작함.<br>
+(trivial) Q1. 교재 중 발췌: "Control: MDP가 주어졌을 때 optimal value function(v<sub>∗</sub>)과 optimal policy(π<sub>∗</sub>)를 구하는 것. 최종 목적인 optimal solution을 구할 수 있다." <br>
+(trivial) Q1-a. control은 최적값 찾는 것임 <br>
+(그런 것 같기도 한데.. control이란 게 꼭 그런건가요? 단어 뜻 그대로 optimization의 목적 아닌가?) <br>
+
 
 ## 내용 정리
 ### Policy Evaluation
