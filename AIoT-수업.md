@@ -46,3 +46,6 @@ layer 20: 0.1009 폭 256
 
 
 cf) aws. sagemaker
+
+
+[밑바닥부터 딥러닝 스터디 정리 내용 slipp ~2017년~](https://www.slipp.net/wiki/pages/viewpage.action?pageId=26641520)
