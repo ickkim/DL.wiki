@@ -10,9 +10,13 @@
 A0. 현재 state의 value의 estimate를 `다음 state의 value의 estimate, V(S<sub>t+1</sub>)` <br>
 로 update하는 것을 bootstrapping 이라고 한다. <br> 
 MC는 bootstrapping을 하지 않고 DP와 TD는 bootstrapping을 한다.<br><br>
-A1. 통계학에서의 부트스트랩 (Bootstrap in statistics)<br>
+A1. TL(시간차 학습)에서 설명, wikipedia.kr <br>
+Richard Sutton 왈, 시간차 학습의 핵심 아이디어는 <br>
+예측이 관측된 결과 뿐만이 아니라 미래에 대한 다른 예측에 잘 부합하도록 수정되도록 하는 것.<br>
+이러한 과정은 부트스트랩이라고 불린다.<br><br>
+A2. 통계학에서의 부트스트랩 (Bootstrap in statistics)<br>
 일단 “bootstrapping”이란 용어는 통계학에서 사용된다. 이는 가설 검증(test)을 하거나 메트릭(metric)을 계산하기 전에 random sampling을 적용하는 방법을 일컫는다.<br>
-A2. ML에서의 부트스트랩 (Bootstrap in machine learning)<br>
+A3. ML에서의 부트스트랩 (Bootstrap in machine learning)<br>
 이 “bootstrapping”은 ML에서도 사용되며, 이는 랜덤 샘플링을 통해 training data를 늘리는 방법이다.
 데이터가 편향이 심할 때, 적은 데이터 수를 늘이기 위해서 쓴다.
 
