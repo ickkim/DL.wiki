@@ -40,3 +40,9 @@ layer 12: 0.1032<br>
 layer 15: 0.0839 폭 256<br>
 layer 17: 0.1009 폭 256<br>
 layer 20: 0.1009 폭 256
+
+
+### CNN
+
+
+cf) aws. sagemaker
