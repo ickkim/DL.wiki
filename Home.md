@@ -22,7 +22,7 @@ DL / RL 스터디 소통, 특히 질의/응답을 위해 만들어봤어요.
 1. [Andrej Karpathy blog: Deep Reinforcement Learning: Pong from Pixels](http://karpathy.github.io/2016/05/31/rl/) <br>
 [A. Karpathy Javascript RL library ](https://cs.stanford.edu/people/karpathy/reinforcejs/)
 1. [Reinforcement Learning and Artificial Intelligence (RLAI)](http://incompleteideas.net/rlai.cs.ualberta.ca/RLAI/rlai.html)
-1. [slideshare 강화학습 기초부터 DQN까지, Curt Park](https://www.slideshare.net/CurtPark1/dqn-reinforcement-learning-from-basics-to-dqn)
+1. [slideshare 강화학습 기초부터 DQN까지, Curt Park](https://www.slideshare.net/CurtPark1/dqn-reinforcement-learning-from-basics-to-dqn) : D. Silver 강의록
 
 
 1. [Richard S. Sutton 책 (Web)](http://www.incompleteideas.net/book/ebook/the-book.html)
