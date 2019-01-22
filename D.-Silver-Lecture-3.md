@@ -3,7 +3,8 @@
 ## 
 
 >**Q5**. DP는 bootstraping 한다고하는데....(model free는 그렇지 않고), bootstraping 뭔가요? <br>
-A0. 현재 state의 value의 estimate를 `다음 state의 value의 estimate, V(S<sub>t+1</sub>)` <br>
+A-1. 잇다른 state들의 value에 대한 추정을 기반으로 현재 state의 value를 추정 [curt park 자료 p80](https://www.slideshare.net/CurtPark1/dqn-reinforcement-learning-from-basics-to-dqn?qid=87e37baf-e15e-4d19-af5c-6a2fc84ae976&v=&b=&from_search=3)<br>
+A0. 현재 state의 value의 estimate를 `다음 state의 value의 estimate`, V(S<sub>t+1</sub>) <br>
 로 update하는 것을 bootstrapping 이라고 한다. <br> 
 MC는 bootstrapping을 하지 않고 DP와 TD는 bootstrapping을 한다.<br><br>
 A1. TL(시간차 학습)에서 설명, wikipedia.kr <br>
