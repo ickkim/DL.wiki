@@ -53,7 +53,7 @@ from [권휘 블로그 4강 Model Free Prediction](https://whikwon.github.io/art
 
 ![](https://whikwon.github.io/images/david_silver/iterative_policy_evaluation.png)
 
-Q3. 마지막 식은 matrix 곱으로 써본 건가요? 저렇게 되나요? ([Lecture 2 확인 요](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-3/_edit)) (맨 윗 부분 추가할 부분으로 안들어가 있음)
+>Q3. 마지막 식은 matrix 곱으로 써본 건가요? 저렇게 되나요? ([Lecture 2 확인 요](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-3/_edit)) (맨 윗 부분 추가할 부분으로 안들어가 있음)
 
 예시2) policy evaluation을 통해서 value function의 참 값을 구할 수 있는지 살펴보는 예제이다. 4×4 바둑판에서 총 16개의 state와 4개의 action(좌,우,상,하)로 이루어져 있다. 이 때 왼쪽 위 모서리, 오른쪽 아래 모서리로 나가는 문제를 풀며 매 움직임 당 reward를 -1로 준다. policy는 uniform random으로 주어진다.
 
