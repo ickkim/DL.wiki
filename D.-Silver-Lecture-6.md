@@ -51,7 +51,7 @@ Supervisor 역할을 대신하는 target value <br>
 
 ### 5.  TD with Value Function Approximation <br>
 TD-target은 biased 하지만 MC에 비해 variance가 작은 특징이 있다.<br>
-1[](https://whikwon.github.io/images/david_silver/TD_value_approx.png)
+![](https://whikwon.github.io/images/david_silver/TD_value_approx.png)
 
 ### 6.  TD(λ) with Value Function Approximation
 * forward view: 전체를 다 본 뒤에 step 별로 가중치를 줘서 합친 값인 G<sup>λ</sup><sub>t</sub>을 target으로 supervised learning으로 value function을 학습
@@ -65,7 +65,8 @@ TD-target은 biased 하지만 MC에 비해 variance가 작은 특징이 있다.<
 Action-Value Function Approximation <br>
 q에 대해서 위와 비슷하게 실시
 
-> Q. 'λ 가 1일 때 MC(no bootstrap)', bootstrap에 대한 이해가 더 필요.
+> Q. 'λ 가 1일 때 MC(no bootstrap)', bootstrap에 대한 이해가 더 필요.<br>
+  A. [Lecture3 맨 위](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-3)
 
 
 ### 8. Gradient TD <br>
