@@ -16,7 +16,9 @@ Deep RL 온라인 응용에서는 게임 외에 별 특별한 게 ~안보이는 
 (어째서) 합성 경로 검색/선정이 (무엇)때문에 어렵다.
 
 ### 가설
-1. 원하는 성능을 `기하학적 기준`으로 도출하여 좋은 타겟 material을 선정 가능하다.
+1. 원하는 성능을 `기하학적 기준`으로 도출하여 `generative neural network`으로 좋은 타겟 material을 `생성` 가능하다.
+
+   1.  repeatedly replaced pieces of a ~protein~ `material` structure with new ~protein~ `submaterial` fragments   
 
 2. 역합성 경로 옵션 1: 역합성 경로를 90년대 ML 해결책 + RL + DNN + (RNN or CNN or GAN or Autoencoder)
 
