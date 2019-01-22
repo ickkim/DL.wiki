@@ -34,7 +34,9 @@ Deep RL 온라인 응용에서는 게임 외에 별 특별한 게 ~안보이는 
 
 
 #### AlphaFold
+> we similarly hope that one day, AI breakthroughs will help us master fundamental scientific problems
+
 ![](https://storage.googleapis.com/deepmind-live-cms/images/Origami-CASP-181127-r01_fig4-method.width-1500.png)
 
-we similarly hope that one day, AI breakthroughs will help us master fundamental scientific problems
+
 
