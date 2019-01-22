@@ -58,9 +58,13 @@ Q. 그림에서 진동이 반으로 준 이유는?
 
 (자주 듣던 건데...)
 
-importance sampling은 원하는 분포에 대한 expectation을 다른 분포에 대한 expectation을 통해서 추정함. Off-policy를 통해서 하려는 목적과 동일하므로 importance sampling을 적용시켜볼 수 있다.
+*  importance sampling이란 다른 두 가지의 확률분포를 함께 이용하여 expected value를 추정하는 방법이다.[Curt Park p126](https://www.slideshare.net/CurtPark1/dqn-reinforcement-learning-from-basics-to-dqn?qid=87e37baf-e15e-4d19-af5c-6a2fc84ae976&v=&b=&from_search=3)
 
->from [개인 블로그 근거 불명확 향수 삭제](http://arongdari.tistory.com/entry/Sampling-MCMC)<br>
+*  importance sampling은 원하는 분포에 대한 expectation을 다른 분포에 대한 expectation을 통해서 추정함. Off-policy를 통해서 하려는 목적과 동일하므로 importance sampling을 적용시켜볼 수 있다.
+
+
+
+>from [개인 블로그 근거 불명확 향후 삭제](http://arongdari.tistory.com/entry/Sampling-MCMC)<br>
 샘플링을 통해 기대값의 근사치를 구하는 기법이다. Rejection Sampling과는 다르게 각각의 sample들이 importance를 가지고 있고 이를 활
 용해서 expectation을 구하는게 key point이다.
 
