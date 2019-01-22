@@ -1,7 +1,10 @@
 ### Goal 
-[AlphaFold](https://deepmind.com/blog/alphafold/)처럼 
+0. (먼저) 원하는 성능을 `기하학적 기준`으로 도출하여 좋은 타겟 material을 합성해내다.
 
-using vast ~genomic~ 합성반응 data to predict ~protein structure~ 역합성 경로. 
+1. [AlphaFold](https://deepmind.com/blog/alphafold/)처럼 
+
+      using vast ~genomic~ 합성반응 data to predict ~protein structure~ 역합성 경로. 
+
 
 ### deep RL 현황
 Deep RL 온라인 응용에서는 게임 외에 별 특별한 게 ~안보이는 듯~ 적은 듯^^
@@ -19,6 +22,7 @@ Deep RL 온라인 응용에서는 게임 외에 별 특별한 게 ~안보이는 
 
 3. 역합성 경로 옵션 2: 2018년 AlphaFold에서 영감받아 +alpha한 해결책
  
+
 
 (2, 3 좀 더 세분화/구체화)
 
