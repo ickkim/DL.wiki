@@ -1,16 +1,31 @@
 ### Goal 
-AlphaFold처럼 
+[AlphaFold](https://deepmind.com/blog/alphafold/)처럼 
 
 using vast ~genomic~ 합성반응 data to predict ~protein structure~ 역합성 경로. 
 
 ### deep RL 현황
-RL 온라인 응용에서는 게임 외에 별 특별한 게 ~안보이는 듯~ 적은 듯^^
+Deep RL 온라인 응용에서는 게임 외에 별 특별한 게 ~안보이는 듯~ 적은 듯^^
+
+### 타겟 material 현황
+(어디)에서 발전이 병목되어있다.
 
 ### 역합성 현황
-
+(어째서) 합성 경로 검색/선정이 (무엇)때문에 어렵다.
 
 ### 가설
+1. 원하는 성능을 `기하학적 기준`으로 도출하여 좋은 타겟 material을 선정 가능하다.
+
+2. 역합성 경로 옵션 1: 역합성 경로를 90년대 ML 해결책 + RL + DNN + (RNN or CNN or GAN or Autoencoder)
+
+3. 역합성 경로 옵션 2: 2018년 AlphaFold에서 영감받아 +alpha한 해결책
+ 
+
+(2, 3 좀 더 세분화/구체화)
 
 
 
+#### AlphaFold
+![](https://storage.googleapis.com/deepmind-live-cms/images/Origami-CASP-181127-r01_fig4-method.width-1500.png)
+
+we similarly hope that one day, AI breakthroughs will help us master fundamental scientific problems
 
