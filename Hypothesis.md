@@ -1,4 +1,4 @@
-### Goal 
+### Goal : 최적 성능 구조 합성 & 합성 경로 찾기(or 만들기)
 0. (먼저) 원하는 성능을 `기하학적 기준`으로 도출하여 좋은 타겟 material을 합성해내다.
 
 1. [AlphaFold](https://deepmind.com/blog/alphafold/)처럼 
