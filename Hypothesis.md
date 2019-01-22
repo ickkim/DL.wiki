@@ -22,7 +22,10 @@ Deep RL 온라인 응용에서는 게임 외에 별 특별한 게 ~안보이는 
 
 2. 역합성 경로 옵션 1: 역합성 경로를 90년대 ML 해결책 + RL + DNN + (RNN or CNN or GAN or Autoencoder)
 
-3. 역합성 경로 옵션 2: 2018년 AlphaFold에서 영감받아 +alpha한 해결책
+3. 역합성 경로 옵션 2: AlphaFold에서 영감받은 +alpha한 해결책
+
+   1.  off policy A3C
+
  
 
 
