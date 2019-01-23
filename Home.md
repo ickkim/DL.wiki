@@ -1,6 +1,7 @@
 DL / RL 스터디 소통, 특히 질의/응답을 위해 만들어봤어요.
 
 ### David Silver RL 강좌 요약/질의 응답
+ - [D. Silver 강좌 1: Intro to RL](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-1)
  - [D. Silver 강좌 2: Markov Decision Processes](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-2)
  - [D. Silver 강좌 3: Planning by Dynamic Programming](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-3)
  - [D. Silver 강좌 4: Model-Free Prediction](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-4) 
