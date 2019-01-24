@@ -81,5 +81,6 @@ Q. 두번째 식에서 LHS π' 들어간 것. 다음 스텝(successor)을 보기
 
 
 > reference <br>
+[Inflearn](https://www.inflearn.com/course/%EA%B0%95%ED%99%94%ED%95%99%EC%8A%B5/planning-by-dynamic-programming/)
 [권휘의 한글 요약 3/10](https://whikwon.github.io/articles/2017-11/RL_Lecture3) <br>
 [D. Silver Lec 3/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/DP.pdf)
