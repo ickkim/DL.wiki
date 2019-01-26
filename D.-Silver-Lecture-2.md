@@ -1,4 +1,7 @@
 # Markov Decision Processes
+## 노트 요약
+![kakaotalk_photo_2019-01-26-19-42-00](https://user-images.githubusercontent.com/19884408/51786075-a6e5b000-21a2-11e9-815b-ef874418958a.jpeg)
+
 
 ## Bellman eqn in matrix form
 (추가)
