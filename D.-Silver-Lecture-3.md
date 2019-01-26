@@ -3,6 +3,8 @@
 ## 노트 요약
 ![kakaotalk_photo_2019-01-26-19-42-09](https://user-images.githubusercontent.com/19884408/51786322-ecf04300-21a5-11e9-94db-b945473dcd8a.jpeg)
 ![kakaotalk_photo_2019-01-26-19-42-14](https://user-images.githubusercontent.com/19884408/51786325-f1b4f700-21a5-11e9-9bac-85c3e32c3649.jpeg)
+![kakaotalk_photo_2019-01-26-19-42-18](https://user-images.githubusercontent.com/19884408/51786326-f4afe780-21a5-11e9-932b-7d6e16560152.jpeg)
+![kakaotalk_photo_2019-01-26-19-42-23](https://user-images.githubusercontent.com/19884408/51786328-f7124180-21a5-11e9-8699-a6b246f9a06d.jpeg)
 
  
 
