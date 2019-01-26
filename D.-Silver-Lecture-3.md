@@ -1,10 +1,9 @@
 # Planning by Dynamic Programming
 
 ## 노트 요약
+![kakaotalk_photo_2019-01-26-19-42-09](https://user-images.githubusercontent.com/19884408/51786322-ecf04300-21a5-11e9-94db-b945473dcd8a.jpeg)
+![kakaotalk_photo_2019-01-26-19-42-14](https://user-images.githubusercontent.com/19884408/51786325-f1b4f700-21a5-11e9-9bac-85c3e32c3649.jpeg)
 
-<img src="https://user-images.githubusercontent.com/19884408/51786087-cc72b980-21a2-11e9-8d53-43645db01491.jpeg" style="transform:rotate(90deg);></img>
-
-<img src="https://user-images.githubusercontent.com/19884408/51786093-d72d4e80-21a2-11e9-939a-6c6651f52ed7.jpeg" style="transform:rotate(90deg);></img>
  
 
 >**Q5**. DP는 bootstraping 한다고하는데....(model free는 그렇지 않고), bootstraping 뭔가요? <br>
