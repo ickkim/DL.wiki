@@ -35,6 +35,21 @@ Deep RL 온라인 응용에서는 게임 외에 별 특별한 게 ~안보이는 
 
 
 
+#### Approach 1
+여러 분야에서의 RL 접근 방향 중,
+
+수학에서는 operation research쪽에서 발전.
+
+경제학에서는 Bounded rationality에서 발전.
+
+이 중에서 검증된 방법이면서 Deep RL에서 아직 쓰지 않은 방법 찾아보기.
+
+#### Approach 2
+향후 다룰 알고리즘 pseudo code 정리/개선
+
+#### Approach 3
+최적화 문제 eqn 마사지
+
 #### AlphaFold
 > we similarly hope that one day, AI breakthroughs will help us master fundamental scientific problems
 
