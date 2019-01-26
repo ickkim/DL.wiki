@@ -1,6 +1,11 @@
 # Planning by Dynamic Programming
 
-## 
+## 노트 요약
+
+<img src="https://user-images.githubusercontent.com/19884408/51786087-cc72b980-21a2-11e9-8d53-43645db01491.jpeg" style="transform:rotate(90deg);></img>
+
+<img src="https://user-images.githubusercontent.com/19884408/51786093-d72d4e80-21a2-11e9-939a-6c6651f52ed7.jpeg" style="transform:rotate(90deg);></img>
+ 
 
 >**Q5**. DP는 bootstraping 한다고하는데....(model free는 그렇지 않고), bootstraping 뭔가요? <br>
 A-1. 잇다른 state들의 value에 대한 추정을 기반으로 현재 state의 value를 추정 [curt park 자료 p80](https://www.slideshare.net/CurtPark1/dqn-reinforcement-learning-from-basics-to-dqn?qid=87e37baf-e15e-4d19-af5c-6a2fc84ae976&v=&b=&from_search=3)<br>
