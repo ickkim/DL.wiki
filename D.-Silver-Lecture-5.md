@@ -1,5 +1,12 @@
 # Model-Free Prediction
 
+### 정리
+* * *
+![](https://whikwon.github.io/images/david_silver/DP_vs_TD.png)
+* * *
+![](https://whikwon.github.io/images/david_silver/DP_vs_TD2.png)
+
+* * *
 ### Model Free Prediction vs. " " Control
 [Model-free prediction](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-4/)
 :Estimate the value function of an unknown MDP
