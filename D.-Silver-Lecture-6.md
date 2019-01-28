@@ -74,6 +74,11 @@ q에 대해서 위와 비슷하게 실시
 * This is why TD can diverge when off-policy or using non-linear function approximation
 * Gradient TD follows true gradient of projected Bellman error
 
+### Convergence of Prediction Algorithms
+![](https://whikwon.github.io/images/david_silver/convergence.png)
+
+### Convergence of Control Algorithms
+![](https://whikwon.github.io/images/david_silver/gradient_TD.png)
 
 # B.  Batch Methods
 지금까지 gradient descent 방법을 통한 value function을 근사하는 예를 살펴보았다. 간단하게 experience를 sampling해서 gradient descent에 비례해서 update 시켜주는 방식인데 이렇게 진행할 경우에 experience를 1회성으로 쓰고 다시 불러오기 때문에 비효율적이다. 그래서 조금 더 효율적으로 하기 위해서 experience를 왕창 뽑아서 batch(training data)를 만드는 것이 필요하고 마찬가지로 gradient descent 방법으로 반복적으로 학습할 수 있게 된다.
