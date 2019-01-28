@@ -6,11 +6,11 @@
 
 ![](https://whikwon.github.io/images/david_silver/policy_advantage.png)
 
-### Objective Function
+### (Policy) Objective Function
 
 최적화 문제를 푸는 방법으로 진행된다. So 목적함수를 정의하자.
 
-아래 Objective Function 4가지 후보가 설명되어 있다.
+아래 Objective Function ~4~3가지 후보가 설명되어 있다.
 
 ![](https://whikwon.github.io/images/david_silver/policy_objective_function.png)
 
