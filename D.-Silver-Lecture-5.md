@@ -1,10 +1,5 @@
 # Model-Free Prediction
 
-### 정리
-* * *
-![](https://whikwon.github.io/images/david_silver/DP_vs_TD.png)
-* * *
-![](https://whikwon.github.io/images/david_silver/DP_vs_TD2.png)
 
 * * *
 ### Model Free Prediction vs. " " Control
@@ -93,6 +88,11 @@ F(x)는 nominal distribution 또는 target distribution이라고 부릅니다.<b
 
 ![](https://whikwon.github.io/images/david_silver/importance_sampling.png)
 
+#### Off-Policy learning정리
+* * *
+![](https://whikwon.github.io/images/david_silver/DP_vs_TD.png)
+* * *
+![](https://whikwon.github.io/images/david_silver/DP_vs_TD2.png)
 
 
 
