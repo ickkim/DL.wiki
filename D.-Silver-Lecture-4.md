@@ -36,7 +36,12 @@ MDP가 주어지지 않았을 때(model-free)를 의미 <br>
 ![](https://whikwon.github.io/images/david_silver/MC_vs_TD.png)
 ![](https://whikwon.github.io/images/david_silver/driving_home.png)
 
+## C. TD(λ)
 
+* forward TD(λ)
+
+* backward TD(λ)
+   * eligibility
 
 > reference <br>
 [권휘의 한글 요약 4/10](https://whikwon.github.io/articles/2017-11/RL_Lecture4) <br>
