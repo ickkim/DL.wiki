@@ -107,16 +107,17 @@ Q. 두번째 식에서 LHS π' 들어간 것. 다음 스텝(successor)을 보기
 
 
 
-### Dynamic Programming Algorithms
-
+## Dynamic Programming Algorithms
 
 지금까지의 요약 
 ![](https://whikwon.github.io/images/david_silver/DP_algorithms.png)
 
-### Extensions to Dynamic Programming
+## Extensions to Dynamic Programming
+*
+*
+*
 
-
-### Contraction Mapping
+## Contraction Mapping
 
 * Iterative policy evaluation converges on v<sub>π</sub>
 
