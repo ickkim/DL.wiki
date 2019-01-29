@@ -1,6 +1,9 @@
 # Model-Free Prediction
 ### 노트 요약
 ![kakaotalk_photo_2019-01-26-19-42-18](https://user-images.githubusercontent.com/19884408/51786326-f4afe780-21a5-11e9-932b-7d6e16560152.jpeg)
+
+(cf1) =  True TD target   ... is unbiased estimate of v<sub>π</sub>(S<sub>t</sub>) 
+
 ![kakaotalk_photo_2019-01-26-19-42-28](https://user-images.githubusercontent.com/19884408/51786330-fbd6f580-21a5-11e9-91b4-af6fb9f39bd5.jpeg)
 ![kakaotalk_image_2019-01-26-20-11-23](https://user-images.githubusercontent.com/19884408/51786365-92a3b200-21a6-11e9-9b54-2bc25cbd6b87.jpeg)
 
@@ -11,10 +14,10 @@
 
 * model-free란? <br>
 MDP가 주어지지 않았을 때(model-free)를 의미 <br>
-* 그럼 이 때 문제를 어떻게 해결할 것인가? MC와 TD가 해결 방법 중 하나인 듯<br>
+* 그럼 이 때 문제를 어떻게 해결할 것인가? MC와 TD가 해결 방법 중 하나<br>
 * (Prediction은 policy evaluation을 다룸)  <br>
-→ (value function을 구하는 문제를 주로 다룸) <br>
-→ (어떤 성능을 RMS error를 통해서 평가) 
+→ (value function을 구함) 
+
 
 ## A. Monte-Carlo Reinforcement Learning
 * model-free인 MC method는 완전한 episode 경험으로부터 직접적으로 배움 <br>
