@@ -14,7 +14,10 @@ agent의 행동을 완전히 나타내며 time-independent(stationary)
 ![](https://whikwon.github.io/images/david_silver/policy.png)
 
 ## 3. Value function
-MDP에서는 state-value function과 action-value function 두가지를 정의/고려
+MDP에서는 state-value function과 action-value function
+
+두 가치함수는 `total **return**` 기대값을 그 값으로 한다.
+
 ![](https://whikwon.github.io/images/david_silver/value_function2.png)
 
 ## 4. Bellman Expectation Equation
