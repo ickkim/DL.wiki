@@ -38,23 +38,24 @@ A3. ML에서의 부트스트랩 (Bootstrap in machine learning)<br>
 (trivial) Q1-a. control은 최적값 찾는 것임 <br>
 (그런 것 같기도 한데.. control이란 게 꼭 그런건가요? 단어 뜻 그대로 optimization의 목적 아닌가?) <br>
 
-
-## 내용 정리
-### Policy Evaluation
+* * *
+### version 1
+* * *
+## Policy Evaluation
 1) Iterative Policy Evaluation <br>
 policy π에 대해 평가를 하기 위해서 value function을 구한다. 방법은 iterative application of Bellman expectation backup 을 사용한다. 아래 그림을 보면 쉬운데 Bellman equation에 따라서 순서대로 one-step lookahead 방식으로 value function을 구하는 방법이다. (v<sub>1</sub>→v<sub>2</sub>→...→v<sub>π</sub>) 순서대로 처리하므로 synchronous backup의 형태로 진행이 된다. <br>
 
 >Q2. (영어 단어) 어떤 점에서 synchronous backup? 순서대로 해서? 순서대로 안할때 asynchronous? <br>
- A. (             )
+ A. ( 전체 states를 매 스텝 다 업데이트 )
 
-> cf) **Javascript에서 동기(Synchronous)와 비동기(Asynchronous) 개념** <br>
+> (완전 무관) **Javascript에서 동기(Synchronous)와 비동기(Asynchronous) 개념** <br>
 동기는 요청과 그 결과가 **동시에** 일어난다는 뜻입니다.<br>
 다시 말하면, 어떤 객체 또는 함수 내부에서 다른 함수를 호출했을 때, 이 함수의 결과를 호출한 쪽에서 처리하면 동기입니다.<br><br>
 비동기는 요청과 그 결과가 동시에 일어나지 않는다는 뜻이며,<br>
 동기와 달리 어떤 객체 또는 함수 내부에서 다른 함수를 호출했을 때, 이 함수의 결과를 호출한 쪽에서 처리하지 않으면 비동기입니다.
 
 > Q. backup? 뭘 뜻하는건가요? <br>
-A. backup은 어떤 state의 value를 미래의 state의 value로 update하는 것을 의미한다. <br>
+A. 어떤 state의 value, v(s<sub>t</sub>)를 미래의 state의 value, v(s<sub>t+i</sub>), i=1 또는 다른 값)로 update하는 것 <br>
 from [권휘 블로그 4강 Model Free Prediction](https://whikwon.github.io/articles/2017-11/RL_Lecture4) 
 
 ![](https://whikwon.github.io/images/david_silver/iterative_policy_evaluation.png)
@@ -70,8 +71,13 @@ from [권휘 블로그 4강 Model Free Prediction](https://whikwon.github.io/art
 
 아래 세 개는 벌써 3번의 iterations만에 optimal policy에 수렴했음을 얘기하는 듯.
 
-### Policy iteration
-평가는 위와 마찬가지로 value function을 통해서 진행하고 개선은 value function에서 action을 greedy하게 택하는 방식을 취한다. 그림으로 나타내면 아래와 같은데 어떤 v,π에서 시작하든 iteration을 통해서 optimal policy, value function에 도달할 수 있다.
+## Policy iteration
+평가는 위와 마찬가지로 value function을 통해서 진행하고 <br>
+개선은 value function에서 action을 greedy하게 택하는 방식을 취한다. 
+
+
+그림으로 나타내면 아래와 같은데 어떤 v,π에서 시작하든 iteration을 통해서  <br>
+`optimal policy`, `optimal value function`에 도달할 수 있다.
 
 ![](https://whikwon.github.io/images/david_silver/policy_iteration.png)
 
@@ -80,13 +86,45 @@ from [권휘 블로그 4강 Model Free Prediction](https://whikwon.github.io/art
 
 Q. 두번째 식에서 LHS π' 들어간 것. 다음 스텝(successor)을 보기 때문에 /'/이 들어간 건지? 아님 그냥 optimal하다는 뜻의 /*/ 대신 쓴 건지? 근데 s'이 아니라 π'(s)이니까 π에서 한단계 optimal하게 업그레이드 하는 것을 말하는 듯
 
+![](https://whikwon.github.io/images/david_silver/jacks_car.png)
+
+## Value iteration
+* optimal policy π를 구하는 것을 목적
+
+*  iterative application of Bellman optimality backup 을 사용
+
+![](https://whikwon.github.io/images/david_silver/value_iteration.png)
+
+* 'policy evaluation을 어느 정도 한 뒤에 구한 value function을 바탕으로 policy를 구할 수 있지 않을까?' 라는 생각을 할 수 있다. <br>
+(small gridworld의 경우 k=3일 때 policy를 구하면 최적의 policy를 얻을 수 있었다.) <br>
+그렇게 해서 나온 것이 value iteration 이다.
+
+*  그래서 value iteration이 policy iteration과 다른 점
+     * value에 대해서만 iteration하고 마지막에 한 번만 policy를 결정하므로 과정 중간에 explicit policy는 없다
+     * 수렴되지 않은 중간 value function을 통해서 policy를 구할 수 없다.
+
+![](https://whikwon.github.io/images/david_silver/shortest_path.png)
+
+
 
 ### Dynamic Programming Algorithms
-지금까지의 진행을 요약하면? 
+
+
+지금까지의 요약 
 ![](https://whikwon.github.io/images/david_silver/DP_algorithms.png)
 
+### Extensions to Dynamic Programming
+
+
+### Contraction Mapping
+
+* Iterative policy evaluation converges on v<sub>π</sub>
+
+* Policy iteration converges on v<sub>*</sub>
+
+* Value iteration converges on v<sub>*</sub>
 
 > reference <br>
-[Inflearn](https://www.inflearn.com/course/%EA%B0%95%ED%99%94%ED%95%99%EC%8A%B5/planning-by-dynamic-programming/)
+[Inflearn](https://www.inflearn.com/course/%EA%B0%95%ED%99%94%ED%95%99%EC%8A%B5/planning-by-dynamic-programming/) <br>
 [권휘의 한글 요약 3/10](https://whikwon.github.io/articles/2017-11/RL_Lecture3) <br>
 [D. Silver Lec 3/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/DP.pdf)
