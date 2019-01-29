@@ -7,7 +7,7 @@
 ![kakaotalk_photo_2019-01-26-19-42-28](https://user-images.githubusercontent.com/19884408/51786330-fbd6f580-21a5-11e9-91b4-af6fb9f39bd5.jpeg)
 ![kakaotalk_image_2019-01-26-20-11-23](https://user-images.githubusercontent.com/19884408/51786365-92a3b200-21a6-11e9-9b54-2bc25cbd6b87.jpeg)
 
-
+geometric mean은 아니다. 합이 1인 weight.
 ##
 > 강의 목적: MDP가 주어지지 않았을 때, 어떤 방법을 사용해서 value function을 정확하게 구할 수 있을까? <br>
 강의 범위: Prediction과 Control([Lec 5](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-5)) 중 Predictions만 다룸<br>
