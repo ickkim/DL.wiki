@@ -1,6 +1,10 @@
 # Model-Free Prediction
 
+Some Markdown text with <span style="color:blue">some *blue* text</span>.
 
+<span style="color:blue">some *This is Blue italic.* text</span>
+
+ome Markdown text with <span style="color:blue">some <em>blue</em> text</span>.</p>
 * * *
 ### Model Free Prediction vs. " " Control
 [Model-free prediction](https://github.com/ickkim/DL/wiki/D.-Silver-Lecture-4/)
