@@ -55,5 +55,5 @@ model은 MDP의 S,A,P,R을 parameter η에 대해 나타낸 것이다
 
 
 > reference <br>
-[권휘의 한글 요약 8/10](https://whikwon.github.io/articles/2017-12/RL_Lecture78) <br>
+[권휘의 한글 요약 8/10](https://whikwon.github.io/articles/2017-12/RL_Lecture8) <br>
 [D. Silver Lec 8/10](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching_files/dyna.pdf)
