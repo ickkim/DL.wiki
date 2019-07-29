@@ -1,0 +1,22 @@
+
+
+* 데이터 인풋 read in 요령
+
+df_x = pandas.read_csv('fname')
+
+xx = numpy.array(df_x)
+
+---
+
+* 데이터 압축
+
+df.to_pickle('fname') -> fname.pkl
+
+---
+
+* data augmentation:
+
+noise_sig = 0.01
+
+noise =  np.random.normal(0, noise_sig, x_for_plt.shape)
+
