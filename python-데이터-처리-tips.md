@@ -29,3 +29,7 @@
 
 > jupyter nbconvert --to script [YOUR_NOTEBOOK].ipynb
 ---
+* numpy array
+
+> x[1,5] x[1][5] 둘 다 가능
+---
