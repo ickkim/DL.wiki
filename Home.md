@@ -36,3 +36,5 @@ DL / RL 스터디 소통, 특히 질의/응답을 위해 만들어봤어요.
 
 ![2019-02-07 6 26 13](https://user-images.githubusercontent.com/19884408/52374814-8fab9a00-2aa1-11e9-8a38-3d5ca6dcab4d.png)
 
+### NLP
+1.  [강의셋팅](https://github.com/ickkim/DL/wiki/nlp-%EA%B0%95%EC%9D%98-%EC%85%8B%ED%8C%85)
